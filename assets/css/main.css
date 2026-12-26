@@ -1,6 +1,6 @@
 body {
   font-family: monospace;
-  letter-spacing: .20em;
+  letter-spacing: .18em;
   margin: 0 auto;
   border-right: .17em solid;
   background-color: black;
@@ -28,20 +28,63 @@ body {
   margin-right: 0;
 }
 
+.side-menu {
+  margin-top: 1em;
+}
+.side-menu .ui.menu .ui.item {
+  text-align: left;
+  margin-left: 1em;
+  margin-right: 1em;
+}
+
 .ui.vertical.stripe {
   padding: 8em 0em;
+	border-radius: 1%;
 }
 .ui.vertical.stripe p + h2 {
   margin-top: 3em;
 }
 .ui.vertical.stripe p {
   text-align: justify;
-  font-size: 0.8em;
 }
 .ui.vertical.stripe li {
   font-size: 0.8em;
 }
+.ui.text p {
+  text-align: justify;
+}
 
 iframe.video {
   margin: 0.8em;
+}
+
+.post {
+  /* aged parchment base + vignette + subtle stain texture */
+  background-color: #e8dcc0;
+  background-image:
+    /* corner/edge burn */
+    radial-gradient(ellipse 120% 110% at 50% 50%,
+      rgba(232, 220, 192, 0) 55%,
+      rgba(138, 107, 66, 0.35) 78%,
+      rgba(74, 50, 26, 0.75) 100%),
+    /* uneven tea-stain blotches */
+    radial-gradient(circle at 18% 22%, rgba(160, 124, 74, 0.18) 0 18%, transparent 42%),
+    radial-gradient(circle at 78% 68%, rgba(150, 112, 66, 0.16) 0 22%, transparent 48%),
+    radial-gradient(circle at 60% 12%, rgba(170, 132, 80, 0.12) 0 14%, transparent 38%),
+    /* fine paper grain */
+    repeating-linear-gradient(0deg,  rgba(120, 88, 48, 0.035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(120, 88, 48, 0.03)  0 1px, transparent 1px 4px);
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+	border-radius: 3%;
+	padding: 2em;
+	color: black;
+}
+
+.post img {
+	width: 100%;
+	height: 100%;
+  object-fit: cover;
+	object-position: center;
 }

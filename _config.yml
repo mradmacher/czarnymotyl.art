@@ -58,3 +58,9 @@ exclude:
 
 collections:
   - lyrics
+defaults:
+  - scope:
+      type: posts
+    values:
+      permalink: /opowiadania/:categories/:title/
+      layout: posts

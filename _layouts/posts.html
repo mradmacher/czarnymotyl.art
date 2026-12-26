@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<div class="ten wide computer sixteen wide mobile column">
+  <div class="ui inverted segment">
+    <div class"ui huge breadcrumb">
+      <a class="section" href="/#tworczosc">Twórczość</a>
+      <i class="divider">/</i>
+      <a class="section" href="/#opowiadania">Opowiadania</a>
+    </div>
+  </div>
+
+  <div class="ui inverted segment">
+    <div class="ui text container post">
+      <h1 class="ui brown header">{{ page.series }}</h1>
+      <h2 class="ui header">{{ page.title }}
+        <div class="sub header">{{ page.subtitle }}</div>
+      </h2>
+      {{ content }}
+    </div>
+  </div>
+</div>
+<div class="three wide computer sixteen wide mobile column side-menu">
+  <div class="ui vertical text secondary inverted menu">
+		<a class="ui item" href="/opowiadania/{{ page.category }}">{{ page.series }}</a>
+    {% assign sorted_posts = site.posts | sort: "date" %}
+    {% for post in sorted_posts %}
+      <a class="ui item" href="{{ post.url }}">{{ post.title }}</a>
+    {% endfor %}
+  </div>
+</div>
