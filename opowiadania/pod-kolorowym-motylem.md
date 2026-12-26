@@ -1,6 +1,6 @@
 ---
 layout: posts
-title: Spis treści
+title: Maszyna do cofania czasu
 series: Pod kolorowym motylem
 category: pod-kolorowym-motylem
 permalink: /opowiadania/pod-kolorowym-motylem/
